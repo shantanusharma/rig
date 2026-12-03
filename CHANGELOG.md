@@ -57,6 +57,20 @@ your PR description.## [0.47.1](https://github.com/0xPlaygrounds/rig/compare/v0.
 
 * [mateobelanger](https://github.com/mateobelanger)
 * [gold-silver-copper](https://github.com/gold-silver-copper)
+## [0.47.3](https://github.com/shantanusharma/rig/compare/v0.47.2...v0.47.3) - 2026-12-03
+
+### Fixed
+
+- *(rig-linear)* format SessionPlan in rig-linear and clarify SessionCloseSystems ([#3494](https://github.com/shantanusharma/rig/pull/3494)) (by [mateobelanger](https://github.com/mateobelanger))
+
+### Other
+
+- *(xtask)* select only what a root manifest or test-support change touches ([#3481](https://github.com/shantanusharma/rig/pull/3481)) (by [gold-silver-copper](https://github.com/gold-silver-copper))
+
+### Contributors
+
+* [gold-silver-copper](https://github.com/gold-silver-copper)
+* [mateobelanger](https://github.com/mateobelanger)
 
 ## [0.47.1](https://github.com/0xPlaygrounds/rig/compare/v0.47.0...v0.47.1) - 2026-11-25
 
