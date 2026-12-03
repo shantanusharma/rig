@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+## [0.47.3](https://github.com/shantanusharma/rig/compare/rig-basics-v0.47.2...rig-basics-v0.47.3) - 2026-12-03
+
+### Fixed
+
+- *(rig-linear)* format SessionPlan in rig-linear and clarify SessionCloseSystems ([#3494](https://github.com/shantanusharma/rig/pull/3494)) (by [mateobelanger](https://github.com/mateobelanger))
+
+### Contributors
+
+* [mateobelanger](https://github.com/mateobelanger)
 ## [0.47.2](https://github.com/0xPlaygrounds/rig/compare/rig-basics-v0.47.1...rig-basics-v0.47.2) - 2026-12-02
 
 ### Added
